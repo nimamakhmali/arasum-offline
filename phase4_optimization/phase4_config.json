@@ -1,0 +1,25 @@
+{
+  "model_dir": "../arabart_xlsum_final",
+  "expected_sha256": "956018131b289cb471395e641327f8847a2f1b40130de129e1132e43a8044fec",
+  "seed": 42,
+  "split": "test",
+  "xlsum_local_jsonl": null,
+  "n_beam": 200,
+  "n_mbr": 40,
+  "warmup": 2,
+  "long_words": 1000,
+  "long_runs": 3,
+  "thread_policy": "p_physical",
+  "threads_fixed": null,
+  "default_variants": ["torch_fp32", "torch_dynint8", "ort_fp32", "ort_int8", "ort_int8_pc", "ort_int8_pc_nolm", "ct2_int8"],
+  "onnx_quant_variants": {
+    "onnx_int8":          {"per_channel": false, "exclude_lm_head": false},
+    "onnx_int8_pc":       {"per_channel": true,  "exclude_lm_head": false},
+    "onnx_int8_pc_nolm":  {"per_channel": true,  "exclude_lm_head": true}
+  },
+  "gate_max_drop": 0.01,
+  "bootstrap_n": 1000,
+  "target_latency_s": 15.0,
+  "baseline_requirement_s": 60.0,
+  "drift_check": true
+}

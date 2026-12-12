@@ -1,0 +1,12 @@
+numpy<2
+transformers==4.44.2
+sentencepiece==0.2.0
+onnx==1.16.2
+onnxruntime==1.19.2
+optimum[onnxruntime]==1.22.0
+ctranslate2>=4.3,<5
+psutil
+pandas
+matplotlib
+tabulate
+huggingface_hub
