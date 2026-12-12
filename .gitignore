@@ -31,3 +31,16 @@ logs/*
 
 # OS
 .DS_Store
+
+
+arabart_xlsum_final(1)
+
+*.zip
+
+*.xml
+
+arasum_training_data
+
+data/
+
+AraBert_FineTune.json

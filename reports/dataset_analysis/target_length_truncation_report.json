@@ -1,0 +1,54 @@
+{
+  "xlsum": {
+    "n": 19783,
+    "mean": 36.47833998887934,
+    "median": 34.0,
+    "p90": 54.0,
+    "p95": 63.0,
+    "p99": 83.0,
+    "max": 318,
+    "pct_truncated_at_128": 0.1,
+    "pct_truncated_at_192": 0.03,
+    "pct_truncated_at_256": 0.02,
+    "pct_truncated_at_320": 0.0
+  },
+  "easc": {
+    "n": 153,
+    "mean": 172.0718954248366,
+    "median": 149.0,
+    "p90": 315.80000000000007,
+    "p95": 387.80000000000007,
+    "p99": 618.0799999999995,
+    "max": 773,
+    "pct_truncated_at_128": 60.13,
+    "pct_truncated_at_192": 33.99,
+    "pct_truncated_at_256": 16.34,
+    "pct_truncated_at_320": 9.8
+  },
+  "wikilingua": {
+    "n": 28820,
+    "mean": 51.22123525329632,
+    "median": 42.0,
+    "p90": 81.0,
+    "p95": 102.0,
+    "p99": 256.0,
+    "max": 970,
+    "pct_truncated_at_128": 2.73,
+    "pct_truncated_at_192": 1.62,
+    "pct_truncated_at_256": 1.0,
+    "pct_truncated_at_320": 0.57
+  },
+  "ALL": {
+    "n": 48756,
+    "mean": 45.618467470670275,
+    "median": 38.0,
+    "p90": 72.0,
+    "p95": 89.0,
+    "p99": 211.0,
+    "max": 970,
+    "pct_truncated_at_128": 1.84,
+    "pct_truncated_at_192": 1.08,
+    "pct_truncated_at_256": 0.65,
+    "pct_truncated_at_320": 0.37
+  }
+}
