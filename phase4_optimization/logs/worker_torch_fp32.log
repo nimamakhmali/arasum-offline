@@ -1,0 +1,31 @@
+[torch_fp32] loaded in 1.08s | RSS 325 MB | threads=2 cpus=[0, 2]
+[torch_fp32:beam] 10/200 mean latency 2.38s
+[torch_fp32:beam] 20/200 mean latency 2.34s
+[torch_fp32:beam] 30/200 mean latency 2.42s
+[torch_fp32:beam] 40/200 mean latency 2.50s
+[torch_fp32:beam] 50/200 mean latency 2.49s
+[torch_fp32:beam] 60/200 mean latency 2.51s
+[torch_fp32:beam] 70/200 mean latency 2.56s
+[torch_fp32:beam] 80/200 mean latency 2.53s
+[torch_fp32:beam] 90/200 mean latency 2.58s
+[torch_fp32:beam] 100/200 mean latency 2.60s
+[torch_fp32:beam] 110/200 mean latency 2.58s
+[torch_fp32:beam] 120/200 mean latency 2.56s
+[torch_fp32:beam] 130/200 mean latency 2.54s
+[torch_fp32:beam] 140/200 mean latency 2.54s
+[torch_fp32:beam] 150/200 mean latency 2.54s
+[torch_fp32:beam] 160/200 mean latency 2.55s
+[torch_fp32:beam] 170/200 mean latency 2.52s
+[torch_fp32:beam] 180/200 mean latency 2.52s
+[torch_fp32:beam] 190/200 mean latency 2.54s
+[torch_fp32:beam] 200/200 mean latency 2.51s
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:615: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+[torch_fp32:mbr] 10/40 mean latency 7.14s
+[torch_fp32:mbr] 20/40 mean latency 6.86s
+[torch_fp32:mbr] 30/40 mean latency 7.00s
+[torch_fp32:mbr] 40/40 mean latency 7.07s
+[torch_fp32:long-beam] 4.09s (1234 tokens, truncated=True)
+[torch_fp32:long-mbr] 9.11s (1234 tokens, truncated=True)
+[torch_fp32] parity vs ArabicSummarizer: {'beam': {'n': 5, 'exact_match_vs_ArabicSummarizer': 1.0}, 'mbr': {'n': 5, 'exact_match_vs_ArabicSummarizer': 1.0}}
+[torch_fp32] DONE | peak RSS 1936 MB | disk 557 MB

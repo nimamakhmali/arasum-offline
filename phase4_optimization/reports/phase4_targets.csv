@@ -1,0 +1,10 @@
+variant,long_beam<15s,long_mbr<15s,mbr_p95<15s,baseline<60s
+torch_fp32,True,True,True,True
+ct2_int8,True,True,True,True
+ort_fp32,True,False,False,True
+ort_fp32_split,True,False,False,True
+ort_int8,True,False,False,True
+ort_int8_pc,True,False,False,True
+ort_int8_pc_nolm,True,False,False,True
+torch_dynint8,True,True,True,True
+torch_dynint8_nolm,True,True,True,True

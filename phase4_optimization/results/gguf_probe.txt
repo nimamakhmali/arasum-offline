@@ -1,0 +1,19 @@
+date: 2026-12-16T08:53:46+03:30
+llama.cpp commit: 08c00f2becc85024ef5cb4d705e402bf9a65b0a0
+--- convert_hf_to_gguf.py: lines mentioning bart/t5 ---
+--- src/llama-arch.cpp: lines mentioning bart/t5 ---
+101:    { LLM_ARCH_T5,               "t5"               },
+102:    { LLM_ARCH_T5ENCODER,        "t5encoder"        },
+--- conversion attempt (MBartForConditionalGeneration -> GGUF f16) ---
+exit code: 1
+date: 2026-12-16T08:53:46+03:30
+llama.cpp commit: 08c00f2becc85024ef5cb4d705e402bf9a65b0a0
+--- convert_hf_to_gguf.py: lines mentioning bart/t5 ---
+--- src/llama-arch.cpp: lines mentioning bart/t5 ---
+101:    { LLM_ARCH_T5,               "t5"               },
+102:    { LLM_ARCH_T5ENCODER,        "t5encoder"        },
+--- conversion attempt (MBartForConditionalGeneration -> GGUF f16) ---
+exit code: 1
+e: MBartForConditionalGeneration
+ERROR:hf-to-gguf:Model MBartForConditionalGeneration is not supported
+RESULT: conversion FAILED/NOT SUPPORTED. Document this log in the report; use ONNX Runtime / CTranslate2 as offline engines.

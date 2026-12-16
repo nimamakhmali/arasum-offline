@@ -1,0 +1,17 @@
+topology: {'allowed': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 'hybrid': True, 'p_physical': [0, 2], 'p_logical': [0, 1, 2, 3], 'all_logical': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 'n_e_logical': 8}
+[probe_p_physical] loaded in 0.78s | RSS 324 MB | threads=2 cpus=[0, 2]
+[probe_p_physical:beam] 6/6 mean latency 3.23s
+[probe_p_physical] DONE | peak RSS 1262 MB | disk 557 MB
+[probe_p_logical] loaded in 1.10s | RSS 324 MB | threads=4 cpus=[0, 1, 2, 3]
+[probe_p_logical:beam] 6/6 mean latency 3.76s
+[probe_p_logical] DONE | peak RSS 1522 MB | disk 557 MB
+[probe_all_logical] loaded in 1.15s | RSS 325 MB | threads=12 cpus=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+[probe_all_logical:beam] 6/6 mean latency 19.86s
+[probe_all_logical] DONE | peak RSS 1532 MB | disk 557 MB
+
+policy        threads  mean latency (beam-8, bs=1)
+p_physical        2    3.233s
+p_logical         4    3.759s
+all_logical      12    19.862s
+
+Best: p_physical  -> set "thread_policy": "p_physical" in phase4_config.json

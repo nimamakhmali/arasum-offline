@@ -1,0 +1,30 @@
+[ort_fp32] loaded in 4.60s | RSS 2259 MB | threads=2 cpus=[0, 2]
+[ort_fp32:beam] 10/200 mean latency 6.48s
+[ort_fp32:beam] 20/200 mean latency 6.29s
+[ort_fp32:beam] 30/200 mean latency 6.29s
+[ort_fp32:beam] 40/200 mean latency 5.83s
+[ort_fp32:beam] 50/200 mean latency 5.79s
+[ort_fp32:beam] 60/200 mean latency 5.60s
+[ort_fp32:beam] 70/200 mean latency 5.46s
+[ort_fp32:beam] 80/200 mean latency 5.48s
+[ort_fp32:beam] 90/200 mean latency 5.57s
+[ort_fp32:beam] 100/200 mean latency 5.67s
+[ort_fp32:beam] 110/200 mean latency 5.64s
+[ort_fp32:beam] 120/200 mean latency 5.50s
+[ort_fp32:beam] 130/200 mean latency 5.48s
+[ort_fp32:beam] 140/200 mean latency 5.48s
+[ort_fp32:beam] 150/200 mean latency 5.46s
+[ort_fp32:beam] 160/200 mean latency 5.54s
+[ort_fp32:beam] 170/200 mean latency 5.50s
+[ort_fp32:beam] 180/200 mean latency 5.51s
+[ort_fp32:beam] 190/200 mean latency 5.54s
+[ort_fp32:beam] 200/200 mean latency 5.50s
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:615: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+[ort_fp32:mbr] 10/40 mean latency 10.38s
+[ort_fp32:mbr] 20/40 mean latency 12.27s
+[ort_fp32:mbr] 30/40 mean latency 13.74s
+[ort_fp32:mbr] 40/40 mean latency 14.18s
+[ort_fp32:long-beam] 11.37s (1234 tokens, truncated=True)
+[ort_fp32:long-mbr] 19.48s (1234 tokens, truncated=True)
+[ort_fp32] DONE | peak RSS 3298 MB | disk 865 MB

@@ -1,3 +1,10 @@
+# --- env guard (phase4) ---
+import sys as _sys
+from pathlib import Path as _Path
+_expected = (_Path(__file__).resolve().parent.parent / ".venv").resolve()
+if _Path(_sys.prefix).resolve() != _expected:
+    raise SystemExit("WRONG PYTHON ENVIRONMENT: " + _sys.prefix + " | expected: " + str(_expected) + " | fix: deactivate; cd phase4_optimization; source .venv/bin/activate")
+# --- end env guard ---
 import hashlib, importlib.util, json, os, re, subprocess, sys
 from pathlib import Path
 

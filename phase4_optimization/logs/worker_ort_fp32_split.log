@@ -1,0 +1,30 @@
+[ort_fp32_split] loaded in 3.53s | RSS 2806 MB | threads=2 cpus=[0, 2]
+[ort_fp32_split:beam] 10/200 mean latency 5.22s
+[ort_fp32_split:beam] 20/200 mean latency 5.38s
+[ort_fp32_split:beam] 30/200 mean latency 5.77s
+[ort_fp32_split:beam] 40/200 mean latency 6.08s
+[ort_fp32_split:beam] 50/200 mean latency 6.04s
+[ort_fp32_split:beam] 60/200 mean latency 5.87s
+[ort_fp32_split:beam] 70/200 mean latency 5.78s
+[ort_fp32_split:beam] 80/200 mean latency 5.74s
+[ort_fp32_split:beam] 90/200 mean latency 5.80s
+[ort_fp32_split:beam] 100/200 mean latency 5.76s
+[ort_fp32_split:beam] 110/200 mean latency 5.70s
+[ort_fp32_split:beam] 120/200 mean latency 5.71s
+[ort_fp32_split:beam] 130/200 mean latency 5.68s
+[ort_fp32_split:beam] 140/200 mean latency 5.69s
+[ort_fp32_split:beam] 150/200 mean latency 5.69s
+[ort_fp32_split:beam] 160/200 mean latency 5.73s
+[ort_fp32_split:beam] 170/200 mean latency 5.66s
+[ort_fp32_split:beam] 180/200 mean latency 5.67s
+[ort_fp32_split:beam] 190/200 mean latency 5.75s
+[ort_fp32_split:beam] 200/200 mean latency 5.70s
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:615: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+[ort_fp32_split:mbr] 10/40 mean latency 17.18s
+[ort_fp32_split:mbr] 20/40 mean latency 15.85s
+[ort_fp32_split:mbr] 30/40 mean latency 16.14s
+[ort_fp32_split:mbr] 40/40 mean latency 16.39s
+[ort_fp32_split:long-beam] 12.07s (1234 tokens, truncated=True)
+[ort_fp32_split:long-mbr] 26.38s (1234 tokens, truncated=True)
+[ort_fp32_split] DONE | peak RSS 4074 MB | disk 1374 MB

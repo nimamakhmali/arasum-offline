@@ -44,3 +44,13 @@ arasum_training_data
 data/
 
 AraBert_FineTune.json
+# phase4 outputs
+phase4_optimization/.venv/
+phase4_optimization/.venv-gguf/
+phase4_optimization/artifacts/
+phase4_optimization/data/
+phase4_optimization/third_party/
+phase4_optimization/results_quick/
+phase4_optimization/reports_quick/
+phase4_optimization/**/*.bak*
+phase4_optimization/package/

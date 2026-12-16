@@ -1,0 +1,281 @@
+threads/CPUs: 2 [0, 2] | quick: False
+
+######## torch_fp32 ########
+[torch_fp32] loaded in 0.86s | RSS 325 MB | threads=2 cpus=[0, 2]
+[torch_fp32:beam] 10/200 mean latency 3.25s
+[torch_fp32:beam] 20/200 mean latency 3.41s
+[torch_fp32:beam] 30/200 mean latency 3.57s
+[torch_fp32:beam] 40/200 mean latency 3.69s
+[torch_fp32:beam] 50/200 mean latency 3.68s
+[torch_fp32:beam] 60/200 mean latency 3.65s
+[torch_fp32:beam] 70/200 mean latency 3.59s
+[torch_fp32:beam] 80/200 mean latency 3.59s
+[torch_fp32:beam] 90/200 mean latency 3.63s
+[torch_fp32:beam] 100/200 mean latency 3.66s
+[torch_fp32:beam] 110/200 mean latency 3.62s
+[torch_fp32:beam] 120/200 mean latency 3.62s
+[torch_fp32:beam] 130/200 mean latency 3.60s
+[torch_fp32:beam] 140/200 mean latency 3.54s
+[torch_fp32:beam] 150/200 mean latency 3.52s
+[torch_fp32:beam] 160/200 mean latency 3.54s
+[torch_fp32:beam] 170/200 mean latency 3.50s
+[torch_fp32:beam] 180/200 mean latency 3.50s
+[torch_fp32:beam] 190/200 mean latency 3.52s
+[torch_fp32:beam] 200/200 mean latency 3.50s
+[torch_fp32:mbr] 10/40 mean latency 8.26s
+[torch_fp32:mbr] 20/40 mean latency 7.82s
+[torch_fp32:mbr] 30/40 mean latency 8.08s
+[torch_fp32:mbr] 40/40 mean latency 8.33s
+[torch_fp32:long-beam] 6.18s (1234 tokens, truncated=True)
+[torch_fp32:long-mbr] 13.65s (1234 tokens, truncated=True)
+[torch_fp32] parity vs ArabicSummarizer: {'beam': {'n': 5, 'exact_match_vs_ArabicSummarizer': 1.0}, 'mbr': {'n': 5, 'exact_match_vs_ArabicSummarizer': 1.0}}
+[torch_fp32] DONE | peak RSS 1900 MB | disk 557 MB
+
+######## torch_dynint8 ########
+[torch_dynint8] loaded in 4.16s | RSS 1166 MB | threads=2 cpus=[0, 2]
+[torch_dynint8:beam] 10/200 mean latency 1.96s
+[torch_dynint8:beam] 20/200 mean latency 1.85s
+[torch_dynint8:beam] 30/200 mean latency 1.94s
+[torch_dynint8:beam] 40/200 mean latency 2.03s
+[torch_dynint8:beam] 50/200 mean latency 1.97s
+[torch_dynint8:beam] 60/200 mean latency 2.00s
+[torch_dynint8:beam] 70/200 mean latency 2.00s
+[torch_dynint8:beam] 80/200 mean latency 2.00s
+[torch_dynint8:beam] 90/200 mean latency 2.02s
+[torch_dynint8:beam] 100/200 mean latency 2.00s
+[torch_dynint8:beam] 110/200 mean latency 2.00s
+[torch_dynint8:beam] 120/200 mean latency 1.99s
+[torch_dynint8:beam] 130/200 mean latency 1.97s
+[torch_dynint8:beam] 140/200 mean latency 1.96s
+[torch_dynint8:beam] 150/200 mean latency 1.94s
+[torch_dynint8:beam] 160/200 mean latency 1.96s
+[torch_dynint8:beam] 170/200 mean latency 1.94s
+[torch_dynint8:beam] 180/200 mean latency 1.93s
+[torch_dynint8:beam] 190/200 mean latency 1.95s
+[torch_dynint8:beam] 200/200 mean latency 1.93s
+[torch_dynint8:mbr] 10/40 mean latency 5.68s
+[torch_dynint8:mbr] 20/40 mean latency 5.46s
+[torch_dynint8:mbr] 30/40 mean latency 5.58s
+[torch_dynint8:mbr] 40/40 mean latency 5.81s
+[torch_dynint8:long-beam] 3.76s (1234 tokens, truncated=True)
+[torch_dynint8:long-mbr] 9.39s (1234 tokens, truncated=True)
+[torch_dynint8] DONE | peak RSS 2111 MB | disk 298 MB
+
+######## torch_dynint8_nolm ########
+[torch_dynint8_nolm] dynamic INT8 on 96 Linear layers (lm_head kept FP32)
+[torch_dynint8_nolm] loaded in 3.37s | RSS 1124 MB | threads=2 cpus=[0, 2]
+[torch_dynint8_nolm:beam] 10/200 mean latency 2.97s
+[torch_dynint8_nolm:beam] 20/200 mean latency 2.90s
+[torch_dynint8_nolm:beam] 30/200 mean latency 2.92s
+[torch_dynint8_nolm:beam] 40/200 mean latency 2.98s
+[torch_dynint8_nolm:beam] 50/200 mean latency 2.98s
+[torch_dynint8_nolm:beam] 60/200 mean latency 2.95s
+[torch_dynint8_nolm:beam] 70/200 mean latency 2.89s
+[torch_dynint8_nolm:beam] 80/200 mean latency 2.86s
+[torch_dynint8_nolm:beam] 90/200 mean latency 2.89s
+[torch_dynint8_nolm:beam] 100/200 mean latency 2.89s
+[torch_dynint8_nolm:beam] 110/200 mean latency 2.87s
+[torch_dynint8_nolm:beam] 120/200 mean latency 2.84s
+[torch_dynint8_nolm:beam] 130/200 mean latency 2.81s
+[torch_dynint8_nolm:beam] 140/200 mean latency 2.81s
+[torch_dynint8_nolm:beam] 150/200 mean latency 2.78s
+[torch_dynint8_nolm:beam] 160/200 mean latency 2.81s
+[torch_dynint8_nolm:beam] 170/200 mean latency 2.77s
+[torch_dynint8_nolm:beam] 180/200 mean latency 2.76s
+[torch_dynint8_nolm:beam] 190/200 mean latency 2.78s
+[torch_dynint8_nolm:beam] 200/200 mean latency 2.76s
+[torch_dynint8_nolm:mbr] 10/40 mean latency 6.94s
+[torch_dynint8_nolm:mbr] 20/40 mean latency 6.83s
+[torch_dynint8_nolm:mbr] 30/40 mean latency 7.00s
+[torch_dynint8_nolm:mbr] 40/40 mean latency 7.28s
+[torch_dynint8_nolm:long-beam] 5.15s (1234 tokens, truncated=True)
+[torch_dynint8_nolm:long-mbr] 11.12s (1234 tokens, truncated=True)
+[torch_dynint8_nolm] DONE | peak RSS 2007 MB | disk 260 MB
+
+######## ort_fp32 ########
+[ort_fp32] loaded in 4.60s | RSS 2259 MB | threads=2 cpus=[0, 2]
+[ort_fp32:beam] 10/200 mean latency 6.48s
+[ort_fp32:beam] 20/200 mean latency 6.29s
+[ort_fp32:beam] 30/200 mean latency 6.29s
+[ort_fp32:beam] 40/200 mean latency 5.83s
+[ort_fp32:beam] 50/200 mean latency 5.79s
+[ort_fp32:beam] 60/200 mean latency 5.60s
+[ort_fp32:beam] 70/200 mean latency 5.46s
+[ort_fp32:beam] 80/200 mean latency 5.48s
+[ort_fp32:beam] 90/200 mean latency 5.57s
+[ort_fp32:beam] 100/200 mean latency 5.67s
+[ort_fp32:beam] 110/200 mean latency 5.64s
+[ort_fp32:beam] 120/200 mean latency 5.50s
+[ort_fp32:beam] 130/200 mean latency 5.48s
+[ort_fp32:beam] 140/200 mean latency 5.48s
+[ort_fp32:beam] 150/200 mean latency 5.46s
+[ort_fp32:beam] 160/200 mean latency 5.54s
+[ort_fp32:beam] 170/200 mean latency 5.50s
+[ort_fp32:beam] 180/200 mean latency 5.51s
+[ort_fp32:beam] 190/200 mean latency 5.54s
+[ort_fp32:beam] 200/200 mean latency 5.50s
+[ort_fp32:mbr] 10/40 mean latency 10.38s
+[ort_fp32:mbr] 20/40 mean latency 12.27s
+[ort_fp32:mbr] 30/40 mean latency 13.74s
+[ort_fp32:mbr] 40/40 mean latency 14.18s
+[ort_fp32:long-beam] 11.37s (1234 tokens, truncated=True)
+[ort_fp32:long-mbr] 19.48s (1234 tokens, truncated=True)
+[ort_fp32] DONE | peak RSS 3298 MB | disk 865 MB
+
+######## ort_fp32_split ########
+[ort_fp32_split] loaded in 3.53s | RSS 2806 MB | threads=2 cpus=[0, 2]
+[ort_fp32_split:beam] 10/200 mean latency 5.22s
+[ort_fp32_split:beam] 20/200 mean latency 5.38s
+[ort_fp32_split:beam] 30/200 mean latency 5.77s
+[ort_fp32_split:beam] 40/200 mean latency 6.08s
+[ort_fp32_split:beam] 50/200 mean latency 6.04s
+[ort_fp32_split:beam] 60/200 mean latency 5.87s
+[ort_fp32_split:beam] 70/200 mean latency 5.78s
+[ort_fp32_split:beam] 80/200 mean latency 5.74s
+[ort_fp32_split:beam] 90/200 mean latency 5.80s
+[ort_fp32_split:beam] 100/200 mean latency 5.76s
+[ort_fp32_split:beam] 110/200 mean latency 5.70s
+[ort_fp32_split:beam] 120/200 mean latency 5.71s
+[ort_fp32_split:beam] 130/200 mean latency 5.68s
+[ort_fp32_split:beam] 140/200 mean latency 5.69s
+[ort_fp32_split:beam] 150/200 mean latency 5.69s
+[ort_fp32_split:beam] 160/200 mean latency 5.73s
+[ort_fp32_split:beam] 170/200 mean latency 5.66s
+[ort_fp32_split:beam] 180/200 mean latency 5.67s
+[ort_fp32_split:beam] 190/200 mean latency 5.75s
+[ort_fp32_split:beam] 200/200 mean latency 5.70s
+[ort_fp32_split:mbr] 10/40 mean latency 17.18s
+[ort_fp32_split:mbr] 20/40 mean latency 15.85s
+[ort_fp32_split:mbr] 30/40 mean latency 16.14s
+[ort_fp32_split:mbr] 40/40 mean latency 16.39s
+[ort_fp32_split:long-beam] 12.07s (1234 tokens, truncated=True)
+[ort_fp32_split:long-mbr] 26.38s (1234 tokens, truncated=True)
+[ort_fp32_split] DONE | peak RSS 4074 MB | disk 1374 MB
+
+######## ort_int8 ########
+[ort_int8] loaded in 3.89s | RSS 1404 MB | threads=2 cpus=[0, 2]
+[ort_int8:beam] 10/200 mean latency 4.43s
+[ort_int8:beam] 20/200 mean latency 4.23s
+[ort_int8:beam] 30/200 mean latency 4.29s
+[ort_int8:beam] 40/200 mean latency 4.38s
+[ort_int8:beam] 50/200 mean latency 4.29s
+[ort_int8:beam] 60/200 mean latency 3.98s
+[ort_int8:beam] 70/200 mean latency 3.79s
+[ort_int8:beam] 80/200 mean latency 3.71s
+[ort_int8:beam] 90/200 mean latency 3.79s
+[ort_int8:beam] 100/200 mean latency 3.83s
+[ort_int8:beam] 110/200 mean latency 3.78s
+[ort_int8:beam] 120/200 mean latency 3.76s
+[ort_int8:beam] 130/200 mean latency 3.73s
+[ort_int8:beam] 140/200 mean latency 3.75s
+[ort_int8:beam] 150/200 mean latency 3.74s
+[ort_int8:beam] 160/200 mean latency 3.79s
+[ort_int8:beam] 170/200 mean latency 3.76s
+[ort_int8:beam] 180/200 mean latency 3.76s
+[ort_int8:beam] 190/200 mean latency 3.77s
+[ort_int8:beam] 200/200 mean latency 3.75s
+[ort_int8:mbr] 10/40 mean latency 12.04s
+[ort_int8:mbr] 20/40 mean latency 12.07s
+[ort_int8:mbr] 30/40 mean latency 12.32s
+[ort_int8:mbr] 40/40 mean latency 12.91s
+[ort_int8:long-beam] 7.01s (1234 tokens, truncated=True)
+[ort_int8:long-mbr] 17.67s (1234 tokens, truncated=True)
+[ort_int8] DONE | peak RSS 2903 MB | disk 698 MB
+
+######## ort_int8_pc ########
+[ort_int8_pc] loaded in 3.77s | RSS 1408 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc:beam] 10/200 mean latency 4.80s
+[ort_int8_pc:beam] 20/200 mean latency 4.40s
+[ort_int8_pc:beam] 30/200 mean latency 4.51s
+[ort_int8_pc:beam] 40/200 mean latency 4.55s
+[ort_int8_pc:beam] 50/200 mean latency 4.46s
+[ort_int8_pc:beam] 60/200 mean latency 4.37s
+[ort_int8_pc:beam] 70/200 mean latency 4.32s
+[ort_int8_pc:beam] 80/200 mean latency 4.21s
+[ort_int8_pc:beam] 90/200 mean latency 4.33s
+[ort_int8_pc:beam] 100/200 mean latency 4.26s
+[ort_int8_pc:beam] 110/200 mean latency 4.19s
+[ort_int8_pc:beam] 120/200 mean latency 4.15s
+[ort_int8_pc:beam] 130/200 mean latency 4.10s
+[ort_int8_pc:beam] 140/200 mean latency 4.11s
+[ort_int8_pc:beam] 150/200 mean latency 4.05s
+[ort_int8_pc:beam] 160/200 mean latency 4.07s
+[ort_int8_pc:beam] 170/200 mean latency 4.04s
+[ort_int8_pc:beam] 180/200 mean latency 4.02s
+[ort_int8_pc:beam] 190/200 mean latency 4.08s
+[ort_int8_pc:beam] 200/200 mean latency 4.02s
+[ort_int8_pc:mbr] 10/40 mean latency 12.52s
+[ort_int8_pc:mbr] 20/40 mean latency 11.84s
+[ort_int8_pc:mbr] 30/40 mean latency 12.52s
+[ort_int8_pc:mbr] 40/40 mean latency 12.80s
+[ort_int8_pc:long-beam] 6.48s (1234 tokens, truncated=True)
+[ort_int8_pc:long-mbr] 18.45s (1234 tokens, truncated=True)
+[ort_int8_pc] DONE | peak RSS 2855 MB | disk 700 MB
+
+######## ort_int8_pc_nolm ########
+[ort_int8_pc_nolm] loaded in 2.72s | RSS 1867 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc_nolm:beam] 10/200 mean latency 3.44s
+[ort_int8_pc_nolm:beam] 20/200 mean latency 3.18s
+[ort_int8_pc_nolm:beam] 30/200 mean latency 3.24s
+[ort_int8_pc_nolm:beam] 40/200 mean latency 3.29s
+[ort_int8_pc_nolm:beam] 50/200 mean latency 3.21s
+[ort_int8_pc_nolm:beam] 60/200 mean latency 3.13s
+[ort_int8_pc_nolm:beam] 70/200 mean latency 3.04s
+[ort_int8_pc_nolm:beam] 80/200 mean latency 2.99s
+[ort_int8_pc_nolm:beam] 90/200 mean latency 3.01s
+[ort_int8_pc_nolm:beam] 100/200 mean latency 3.02s
+[ort_int8_pc_nolm:beam] 110/200 mean latency 2.98s
+[ort_int8_pc_nolm:beam] 120/200 mean latency 2.96s
+[ort_int8_pc_nolm:beam] 130/200 mean latency 2.91s
+[ort_int8_pc_nolm:beam] 140/200 mean latency 2.91s
+[ort_int8_pc_nolm:beam] 150/200 mean latency 2.90s
+[ort_int8_pc_nolm:beam] 160/200 mean latency 2.93s
+[ort_int8_pc_nolm:beam] 170/200 mean latency 2.97s
+[ort_int8_pc_nolm:beam] 180/200 mean latency 3.03s
+[ort_int8_pc_nolm:beam] 190/200 mean latency 3.09s
+[ort_int8_pc_nolm:beam] 200/200 mean latency 3.10s
+[ort_int8_pc_nolm:mbr] 10/40 mean latency 11.65s
+[ort_int8_pc_nolm:mbr] 20/40 mean latency 11.44s
+[ort_int8_pc_nolm:mbr] 30/40 mean latency 11.97s
+[ort_int8_pc_nolm:mbr] 40/40 mean latency 12.27s
+[ort_int8_pc_nolm:long-beam] 6.15s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm:long-mbr] 15.59s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm] DONE | peak RSS 3186 MB | disk 929 MB
+
+######## ct2_int8 ########
+[ct2_int8] loaded in 0.33s | RSS 523 MB | threads=2 cpus=[0, 2]
+[ct2_int8:beam] 10/200 mean latency 0.75s
+[ct2_int8:beam] 20/200 mean latency 0.72s
+[ct2_int8:beam] 30/200 mean latency 0.71s
+[ct2_int8:beam] 40/200 mean latency 0.74s
+[ct2_int8:beam] 50/200 mean latency 0.76s
+[ct2_int8:beam] 60/200 mean latency 0.78s
+[ct2_int8:beam] 70/200 mean latency 0.77s
+[ct2_int8:beam] 80/200 mean latency 0.78s
+[ct2_int8:beam] 90/200 mean latency 0.79s
+[ct2_int8:beam] 100/200 mean latency 0.81s
+[ct2_int8:beam] 110/200 mean latency 0.83s
+[ct2_int8:beam] 120/200 mean latency 0.83s
+[ct2_int8:beam] 130/200 mean latency 0.84s
+[ct2_int8:beam] 140/200 mean latency 0.85s
+[ct2_int8:beam] 150/200 mean latency 0.84s
+[ct2_int8:beam] 160/200 mean latency 0.85s
+[ct2_int8:beam] 170/200 mean latency 0.83s
+[ct2_int8:beam] 180/200 mean latency 0.83s
+[ct2_int8:beam] 190/200 mean latency 0.83s
+[ct2_int8:beam] 200/200 mean latency 0.81s
+[ct2_int8:mbr] 10/40 mean latency 4.79s
+[ct2_int8:mbr] 20/40 mean latency 4.61s
+[ct2_int8:mbr] 30/40 mean latency 4.47s
+[ct2_int8:mbr] 40/40 mean latency 4.41s
+[ct2_int8:long-beam] 1.76s (1234 tokens, truncated=True)
+[ct2_int8:long-mbr] 7.65s (1234 tokens, truncated=True)
+[ct2_int8] DONE | peak RSS 1266 MB | disk 147 MB
+
+######## drift check: torch_fp32 again (thermal/background-load detector) ########
+[torch_fp32_recheck] loaded in 1.02s | RSS 324 MB | threads=2 cpus=[0, 2]
+[torch_fp32_recheck:beam] 10/20 mean latency 2.58s
+[torch_fp32_recheck:beam] 20/20 mean latency 2.60s
+[torch_fp32_recheck] DONE | peak RSS 1470 MB | disk 557 MB
+
+benchmark finished -> python scripts/s08_report.py

@@ -1,0 +1,30 @@
+[ort_int8_pc_nolm] loaded in 2.72s | RSS 1867 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc_nolm:beam] 10/200 mean latency 3.44s
+[ort_int8_pc_nolm:beam] 20/200 mean latency 3.18s
+[ort_int8_pc_nolm:beam] 30/200 mean latency 3.24s
+[ort_int8_pc_nolm:beam] 40/200 mean latency 3.29s
+[ort_int8_pc_nolm:beam] 50/200 mean latency 3.21s
+[ort_int8_pc_nolm:beam] 60/200 mean latency 3.13s
+[ort_int8_pc_nolm:beam] 70/200 mean latency 3.04s
+[ort_int8_pc_nolm:beam] 80/200 mean latency 2.99s
+[ort_int8_pc_nolm:beam] 90/200 mean latency 3.01s
+[ort_int8_pc_nolm:beam] 100/200 mean latency 3.02s
+[ort_int8_pc_nolm:beam] 110/200 mean latency 2.98s
+[ort_int8_pc_nolm:beam] 120/200 mean latency 2.96s
+[ort_int8_pc_nolm:beam] 130/200 mean latency 2.91s
+[ort_int8_pc_nolm:beam] 140/200 mean latency 2.91s
+[ort_int8_pc_nolm:beam] 150/200 mean latency 2.90s
+[ort_int8_pc_nolm:beam] 160/200 mean latency 2.93s
+[ort_int8_pc_nolm:beam] 170/200 mean latency 2.97s
+[ort_int8_pc_nolm:beam] 180/200 mean latency 3.03s
+[ort_int8_pc_nolm:beam] 190/200 mean latency 3.09s
+[ort_int8_pc_nolm:beam] 200/200 mean latency 3.10s
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:615: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+[ort_int8_pc_nolm:mbr] 10/40 mean latency 11.65s
+[ort_int8_pc_nolm:mbr] 20/40 mean latency 11.44s
+[ort_int8_pc_nolm:mbr] 30/40 mean latency 11.97s
+[ort_int8_pc_nolm:mbr] 40/40 mean latency 12.27s
+[ort_int8_pc_nolm:long-beam] 6.15s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm:long-mbr] 15.59s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm] DONE | peak RSS 3186 MB | disk 929 MB

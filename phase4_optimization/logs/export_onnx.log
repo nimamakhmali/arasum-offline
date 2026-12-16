@@ -1,0 +1,178 @@
+Framework not specified. Using pt to export the model.
+Using the export variant default. Available variants are:
+    - default: The default ONNX variant.
+Some non-default generation parameters are set in the model config. These should go into a GenerationConfig file (https://huggingface.co/docs/transformers/generation_strategies#save-a-custom-decoding-strategy-with-your-model) instead. This warning will be raised to an exception in v4.41.
+Non-default generation parameters: {'early_stopping': True, 'num_beams': 4, 'no_repeat_ngram_size': 3, 'forced_eos_token_id': 2}
+
+***** Exporting submodel 1/3: MBartEncoder *****
+Using framework PyTorch: 2.4.1+cpu
+Overriding 1 configuration item(s)
+	- use_cache -> False
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/models/mbart/modeling_mbart.py:223: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if attn_weights.size() != (bsz * self.num_heads, tgt_len, src_len):
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/models/mbart/modeling_mbart.py:230: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if attention_mask.size() != (bsz, 1, tgt_len, src_len):
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/models/mbart/modeling_mbart.py:262: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if attn_output.size() != (bsz * self.num_heads, tgt_len, self.head_dim):
+
+***** Exporting submodel 2/3: MBartForConditionalGeneration *****
+Using framework PyTorch: 2.4.1+cpu
+Overriding 1 configuration item(s)
+	- use_cache -> True
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/modeling_attn_mask_utils.py:86: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if input_shape[-1] > 1 or self.sliding_window is not None:
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/modeling_attn_mask_utils.py:162: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if past_key_values_length > 0:
+
+***** Exporting submodel 3/3: MBartForConditionalGeneration *****
+Using framework PyTorch: 2.4.1+cpu
+Overriding 1 configuration item(s)
+	- use_cache -> True
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/models/mbart/modeling_mbart.py:185: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  and past_key_value[0].shape[2] == key_value_states.shape[1]
+Post-processing the exported models...
+Weight deduplication check in the ONNX export requires accelerate. Please install accelerate to run it.
+The two models proto have different outputs (25 and 13 outputs). Constant outputs will be added to unify the two models outputs. This is expected for encoder-decoder models where cached cross-attention key/values are constant outputs, omitted in the model with KV cache.
+Adding a constant output for present.0.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.0.encoder.value of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.1.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.1.encoder.value of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.2.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.2.encoder.value of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.3.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.3.encoder.value of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.4.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.4.encoder.value of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.5.encoder.key of shape [0, 12, 1, 64] in model2.
+Adding a constant output for present.5.encoder.value of shape [0, 12, 1, 64] in model2.
+
+Validating ONNX model /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/artifacts/onnx_fp32/encoder_model.onnx...
+	-[✓] ONNX model output names match reference model (last_hidden_state)
+	- Validating ONNX Model output "last_hidden_state":
+		-[✓] (2, 16, 768) matches (2, 16, 768)
+		-[✓] all values close (atol: 1e-05)
+
+Validating ONNX model /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/artifacts/onnx_fp32/decoder_model_merged.onnx...
+	-[✓] ONNX model output names match reference model (logits, present.1.decoder.key, present.3.encoder.key, present.1.decoder.value, present.2.decoder.key, present.4.encoder.value, present.4.decoder.key, present.0.decoder.key, present.4.encoder.key, present.3.encoder.value, present.5.decoder.key, present.0.encoder.key, present.5.encoder.value, present.2.encoder.value, present.3.decoder.key, present.5.decoder.value, present.0.decoder.value, present.2.decoder.value, present.0.encoder.value, present.3.decoder.value, present.4.decoder.value, present.5.encoder.key, present.1.encoder.key, present.2.encoder.key, present.1.encoder.value)
+	- Validating ONNX Model output "logits":
+		-[✓] (2, 16, 50002) matches (2, 16, 50002)
+		-[x] values not close enough, max diff: 3.123283386230469e-05 (atol: 1e-05)
+	- Validating ONNX Model output "present.0.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.0.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.0.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.0.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.decoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.decoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.encoder.key":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.encoder.value":
+		-[✓] (2, 12, 16, 64) matches (2, 12, 16, 64)
+		-[✓] all values close (atol: 1e-05)
+
+Validating ONNX model /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/artifacts/onnx_fp32/decoder_model_merged.onnx...
+	-[✓] ONNX model output names match reference model (logits, present.1.decoder.value, present.1.decoder.key, present.3.decoder.value, present.3.decoder.key, present.2.decoder.key, present.5.decoder.value, present.0.decoder.value, present.2.decoder.value, present.4.decoder.value, present.4.decoder.key, present.0.decoder.key, present.5.decoder.key)
+	- Validating ONNX Model output "logits":
+		-[✓] (2, 1, 50002) matches (2, 1, 50002)
+		-[x] values not close enough, max diff: 2.002716064453125e-05 (atol: 1e-05)
+	- Validating ONNX Model output "present.0.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.0.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.1.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.2.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.3.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.4.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.decoder.key":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+	- Validating ONNX Model output "present.5.decoder.value":
+		-[✓] (2, 12, 17, 64) matches (2, 12, 17, 64)
+		-[✓] all values close (atol: 1e-05)
+Validation for the model /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/artifacts/onnx_fp32/decoder_model_merged.onnx raised: The maximum absolute difference between the output of the reference model and the ONNX exported model is not within the set tolerance 1e-05:
+- logits: max diff = 3.123283386230469e-05
+The ONNX export succeeded with the warning: The maximum absolute difference between the output of the reference model and the ONNX exported model is not within the set tolerance 1e-05:
+- logits: max diff = 2.002716064453125e-05.
+ The exported model was saved at: /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/artifacts/onnx_fp32

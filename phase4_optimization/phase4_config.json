@@ -11,11 +11,30 @@
   "long_runs": 3,
   "thread_policy": "p_physical",
   "threads_fixed": null,
-  "default_variants": ["torch_fp32", "torch_dynint8", "ort_fp32", "ort_int8", "ort_int8_pc", "ort_int8_pc_nolm", "ct2_int8"],
+  "default_variants": [
+    "torch_fp32",
+    "torch_dynint8",
+    "torch_dynint8_nolm",
+    "ort_fp32",
+    "ort_fp32_split",
+    "ort_int8",
+    "ort_int8_pc",
+    "ort_int8_pc_nolm",
+    "ct2_int8"
+  ],
   "onnx_quant_variants": {
-    "onnx_int8":          {"per_channel": false, "exclude_lm_head": false},
-    "onnx_int8_pc":       {"per_channel": true,  "exclude_lm_head": false},
-    "onnx_int8_pc_nolm":  {"per_channel": true,  "exclude_lm_head": true}
+    "onnx_int8": {
+      "per_channel": false,
+      "exclude_lm_head": false
+    },
+    "onnx_int8_pc": {
+      "per_channel": true,
+      "exclude_lm_head": false
+    },
+    "onnx_int8_pc_nolm": {
+      "per_channel": true,
+      "exclude_lm_head": true
+    }
   },
   "gate_max_drop": 0.01,
   "bootstrap_n": 1000,

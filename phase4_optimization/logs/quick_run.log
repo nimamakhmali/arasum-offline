@@ -1,0 +1,82 @@
+threads/CPUs: 2 [0, 2] | quick: True
+
+######## torch_fp32 ########
+[torch_fp32] loaded in 0.85s | RSS 324 MB | threads=2 cpus=[0, 2]
+[torch_fp32:beam] 10/10 mean latency 3.86s
+[torch_fp32:mbr] 3/3 mean latency 6.83s
+[torch_fp32:long-beam] 5.79s (1234 tokens, truncated=True)
+[torch_fp32:long-mbr] 11.55s (1234 tokens, truncated=True)
+[torch_fp32] parity vs ArabicSummarizer: {'beam': {'n': 3, 'exact_match_vs_ArabicSummarizer': 1.0}, 'mbr': {'n': 3, 'exact_match_vs_ArabicSummarizer': 1.0}}
+[torch_fp32] DONE | peak RSS 1647 MB | disk 557 MB
+
+######## torch_dynint8 ########
+[torch_dynint8] loaded in 4.76s | RSS 1090 MB | threads=2 cpus=[0, 2]
+[torch_dynint8:beam] 10/10 mean latency 2.29s
+[torch_dynint8:mbr] 3/3 mean latency 4.59s
+[torch_dynint8:long-beam] 4.11s (1234 tokens, truncated=True)
+[torch_dynint8:long-mbr] 9.55s (1234 tokens, truncated=True)
+[torch_dynint8] DONE | peak RSS 1827 MB | disk 298 MB
+
+######## torch_dynint8_nolm ########
+[torch_dynint8_nolm] dynamic INT8 on 96 Linear layers (lm_head kept FP32)
+[torch_dynint8_nolm] loaded in 3.10s | RSS 1114 MB | threads=2 cpus=[0, 2]
+[torch_dynint8_nolm:beam] 10/10 mean latency 2.98s
+[torch_dynint8_nolm:mbr] 3/3 mean latency 6.14s
+[torch_dynint8_nolm:long-beam] 4.64s (1234 tokens, truncated=True)
+[torch_dynint8_nolm:long-mbr] 9.09s (1234 tokens, truncated=True)
+[torch_dynint8_nolm] DONE | peak RSS 1837 MB | disk 260 MB
+
+######## ort_fp32 ########
+[ort_fp32] loaded in 3.04s | RSS 2260 MB | threads=2 cpus=[0, 2]
+[ort_fp32:beam] 10/10 mean latency 6.29s
+[ort_fp32:mbr] 3/3 mean latency 10.86s
+[ort_fp32:long-beam] 9.90s (1234 tokens, truncated=True)
+[ort_fp32:long-mbr] 20.33s (1234 tokens, truncated=True)
+[ort_fp32] DONE | peak RSS 3492 MB | disk 865 MB
+
+######## ort_fp32_split ########
+[ort_fp32_split] loaded in 4.57s | RSS 2796 MB | threads=2 cpus=[0, 2]
+[ort_fp32_split:beam] 10/10 mean latency 6.04s
+[ort_fp32_split:mbr] 3/3 mean latency 10.70s
+[ort_fp32_split:long-beam] 9.31s (1234 tokens, truncated=True)
+[ort_fp32_split:long-mbr] 17.84s (1234 tokens, truncated=True)
+[ort_fp32_split] DONE | peak RSS 3713 MB | disk 1374 MB
+
+######## ort_int8 ########
+[ort_int8] loaded in 2.69s | RSS 1406 MB | threads=2 cpus=[0, 2]
+[ort_int8:beam] 10/10 mean latency 3.33s
+[ort_int8:mbr] 3/3 mean latency 9.27s
+[ort_int8:long-beam] 4.56s (1234 tokens, truncated=True)
+[ort_int8:long-mbr] 15.05s (1234 tokens, truncated=True)
+[ort_int8] DONE | peak RSS 2854 MB | disk 698 MB
+
+######## ort_int8_pc ########
+[ort_int8_pc] loaded in 2.79s | RSS 1401 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc:beam] 10/10 mean latency 4.08s
+[ort_int8_pc:mbr] 3/3 mean latency 9.71s
+[ort_int8_pc:long-beam] 5.05s (1234 tokens, truncated=True)
+[ort_int8_pc:long-mbr] 15.99s (1234 tokens, truncated=True)
+[ort_int8_pc] DONE | peak RSS 2872 MB | disk 700 MB
+
+######## ort_int8_pc_nolm ########
+[ort_int8_pc_nolm] loaded in 3.65s | RSS 1881 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc_nolm:beam] 10/10 mean latency 4.23s
+[ort_int8_pc_nolm:mbr] 3/3 mean latency 9.85s
+[ort_int8_pc_nolm:long-beam] 3.76s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm:long-mbr] 15.80s (1234 tokens, truncated=True)
+[ort_int8_pc_nolm] DONE | peak RSS 3169 MB | disk 929 MB
+
+######## ct2_int8 ########
+[ct2_int8] loaded in 0.32s | RSS 523 MB | threads=2 cpus=[0, 2]
+[ct2_int8:beam] 10/10 mean latency 1.38s
+[ct2_int8:mbr] 3/3 mean latency 4.11s
+[ct2_int8:long-beam] 1.09s (1234 tokens, truncated=True)
+[ct2_int8:long-mbr] 5.77s (1234 tokens, truncated=True)
+[ct2_int8] DONE | peak RSS 1308 MB | disk 147 MB
+
+######## drift check: torch_fp32 again (thermal/background-load detector) ########
+[torch_fp32_recheck] loaded in 1.02s | RSS 324 MB | threads=2 cpus=[0, 2]
+[torch_fp32_recheck:beam] 10/10 mean latency 3.02s
+[torch_fp32_recheck] DONE | peak RSS 1273 MB | disk 557 MB
+
+benchmark finished -> python scripts/s08_report.py --quick

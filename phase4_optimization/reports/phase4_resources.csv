@@ -1,0 +1,10 @@
+variant,disk_MB,load_s,RSS_after_load_MB,peak_RSS_MB,peak_vs_base
+torch_fp32,557,0.862,325,1900,1.0
+ct2_int8,147,0.33,523,1266,0.666
+ort_fp32,865,4.603,2259,3298,1.736
+ort_fp32_split,1374,3.528,2806,4074,2.144
+ort_int8,698,3.886,1404,2903,1.528
+ort_int8_pc,700,3.772,1408,2855,1.503
+ort_int8_pc_nolm,929,2.72,1867,3186,1.677
+torch_dynint8,298,4.159,1166,2111,1.111
+torch_dynint8_nolm,260,3.372,1124,2007,1.056

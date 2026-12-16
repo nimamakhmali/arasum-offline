@@ -58,11 +58,17 @@ v = a.variant
 t_load0 = time.perf_counter()
 tok = AutoTokenizer.from_pretrained(a.model_dir)
 model_obj, ct2, disk_mb = None, None, a.disk_mb
-if v in ("torch_fp32", "torch_dynint8"):
+if v in ("torch_fp32", "torch_dynint8", "torch_dynint8_nolm"):
     from transformers import AutoModelForSeq2SeqLM
     mdl = AutoModelForSeq2SeqLM.from_pretrained(a.model_dir, torch_dtype=torch.float32).eval()
-    if v == "torch_dynint8":
-        mdl = torch.ao.quantization.quantize_dynamic(mdl, {torch.nn.Linear}, dtype=torch.qint8)
+    if v in ("torch_dynint8", "torch_dynint8_nolm"):
+        if v == "torch_dynint8_nolm":
+            # quantize every nn.Linear except the (tied) output projection lm_head
+            lin = {n for n, mod in mdl.named_modules() if isinstance(mod, torch.nn.Linear) and n != "lm_head"}
+            print(f"[{a.tag}] dynamic INT8 on {len(lin)} Linear layers (lm_head kept FP32)", flush=True)
+            mdl = torch.ao.quantization.quantize_dynamic(mdl, lin, dtype=torch.qint8)
+        else:
+            mdl = torch.ao.quantization.quantize_dynamic(mdl, {torch.nn.Linear}, dtype=torch.qint8)
         with tempfile.NamedTemporaryFile(suffix=".pt", delete=False) as f:
             tmp = f.name
         torch.save(mdl.state_dict(), tmp); disk_mb = os.path.getsize(tmp) / 1e6; os.unlink(tmp)

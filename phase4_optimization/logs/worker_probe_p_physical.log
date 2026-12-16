@@ -1,0 +1,3 @@
+[probe_p_physical] loaded in 0.78s | RSS 324 MB | threads=2 cpus=[0, 2]
+[probe_p_physical:beam] 6/6 mean latency 3.23s
+[probe_p_physical] DONE | peak RSS 1262 MB | disk 557 MB

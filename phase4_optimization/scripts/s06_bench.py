@@ -11,7 +11,7 @@ ap.add_argument("--probe-threads", action="store_true")
 args = ap.parse_args()
 
 ART_OF = {"ort_fp32": "onnx_fp32", "ort_int8": "onnx_int8", "ort_int8_pc": "onnx_int8_pc",
-          "ort_int8_pc_nolm": "onnx_int8_pc_nolm", "ct2_int8": "ct2_int8"}
+          "ort_int8_pc_nolm": "onnx_int8_pc_nolm", "ct2_int8": "ct2_int8", "ort_fp32_split": "onnx_fp32_split"}
 q = dict(n_beam=10, n_mbr=3, long_runs=1) if args.quick else {}
 
 if args.probe_threads:

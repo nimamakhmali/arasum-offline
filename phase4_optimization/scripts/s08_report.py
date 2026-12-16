@@ -104,10 +104,12 @@ if drift.exists():
                 ("(OK)" if 0.9 <= dr <= 1.1 else "(WARNING: >10% drift; timings may be unreliable (thermal throttling or background load))")
     print("\n" + drift_txt)
 
-cands = [t for t in order if t != BASE and gate_beam.get(t) == "PASS" and long_mbr.get(t) is not None]
+base_long = long_mbr.get(BASE)
+cands = [t for t in order if t != BASE and gate_beam.get(t) == "PASS" and long_mbr.get(t) is not None
+         and (base_long is None or long_mbr[t] < base_long)]
 rec = min(cands, key=lambda t: long_mbr[t]) if cands else None
-rec_txt = (f"Recommended: {rec} (fastest ~{CFG['long_words']}-word MBR latency among variants that pass the beam quality gate)."
-           if rec else "No quantized variant passed the quality gate; see the table and the fallback options.")
+rec_txt = (f"Recommended: {rec} (fastest ~{CFG['long_words']}-word MBR latency among variants that pass the beam quality gate and are faster than the baseline)."
+           if rec else "No quantized variant is both faster than the baseline and passing the beam quality gate; see the table and the fallback options.")
 print("\n" + rec_txt)
 
 for name, df in (("resources", df_res), ("latency", df_lat), ("quality", df_q), ("targets", df_tgt)):
@@ -132,7 +134,7 @@ md = ["# BitForge: Phase 4 optimization report (auto-generated)\n",
       f"Samples: beam N={g(b, 'stats', 'beam', 'n')}, MBR N={g(b, 'stats', 'mbr', 'n')} (random XL-Sum Arabic test samples, seed {CFG['seed']}); "
       f"long text {lg.get('words')} words = {lg.get('tokens')} tokens, max source {lg.get('max_src')}, truncated={lg.get('truncated')}",
       "\n**Baseline = the original FP32 model on this CPU (not the GPU numbers of phase 3).** ROUGE = the project's own implementation (`summarizer.py`, normalized word tokens, F1). "
-      "Quality gate: lower 95% bootstrap bound of the paired delta (R1 and RL) >= -%.3f. The MBR quality comparison uses few samples and is informational.\n" % GATE,
+      "Quality gate: lower 95%% bootstrap bound of the paired delta (R1 and RL) >= -%.3f. The MBR quality comparison uses few samples and is informational.\n" % GATE,
       "## Resources\n", df_res.to_markdown(index=False), "\n## Latency\n", df_lat.to_markdown(index=False),
       "\n## Quality\n", df_q.to_markdown(index=False), f"\n## Target check (<{TARGET:.0f}s)\n", df_tgt.to_markdown(index=False),
       "\n" + drift_txt, "\n" + rec_txt,

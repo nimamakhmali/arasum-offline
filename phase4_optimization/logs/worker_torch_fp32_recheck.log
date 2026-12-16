@@ -1,0 +1,4 @@
+[torch_fp32_recheck] loaded in 1.14s | RSS 325 MB | threads=2 cpus=[0, 2]
+[torch_fp32_recheck:beam] 10/20 mean latency 2.68s
+[torch_fp32_recheck:beam] 20/20 mean latency 2.59s
+[torch_fp32_recheck] DONE | peak RSS 1300 MB | disk 557 MB

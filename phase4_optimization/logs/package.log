@@ -1,0 +1,13 @@
+[PASS] beam non-empty Arabic (0.70s)
+[PASS] beam deterministic 
+[PASS] mbr non-empty Arabic (3.20s)
+[PASS] long input (truncated) beam (1.94s)
+[PASS] empty input returns empty 
+
+beam : أعلنت وزارة الصحة اليوم عن إطلاق حملة وطنية للتطعيم ضد الإنفلونزا الموسمية تستهدف كبار السن والأطفال والعاملين في القطاع الصحي.
+mbr  : أعلنت وزارة الصحة اليوم عن إطلاق حملة وطنية للتطعيم ضد الإنفلونزا الموسمية تستهدف كبار السن والأطفال والعاملين في القطاع الصحي.
+SELFTEST_OK
+source model SHA-256 MATCH
+package written: /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/package/arabic_summarizer_ct2_int8 (152 MB, 14 files)
+
+running selftest from a different cwd (offline) ...

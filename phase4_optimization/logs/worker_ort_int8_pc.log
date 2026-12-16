@@ -1,0 +1,30 @@
+[ort_int8_pc] loaded in 3.77s | RSS 1408 MB | threads=2 cpus=[0, 2]
+[ort_int8_pc:beam] 10/200 mean latency 4.80s
+[ort_int8_pc:beam] 20/200 mean latency 4.40s
+[ort_int8_pc:beam] 30/200 mean latency 4.51s
+[ort_int8_pc:beam] 40/200 mean latency 4.55s
+[ort_int8_pc:beam] 50/200 mean latency 4.46s
+[ort_int8_pc:beam] 60/200 mean latency 4.37s
+[ort_int8_pc:beam] 70/200 mean latency 4.32s
+[ort_int8_pc:beam] 80/200 mean latency 4.21s
+[ort_int8_pc:beam] 90/200 mean latency 4.33s
+[ort_int8_pc:beam] 100/200 mean latency 4.26s
+[ort_int8_pc:beam] 110/200 mean latency 4.19s
+[ort_int8_pc:beam] 120/200 mean latency 4.15s
+[ort_int8_pc:beam] 130/200 mean latency 4.10s
+[ort_int8_pc:beam] 140/200 mean latency 4.11s
+[ort_int8_pc:beam] 150/200 mean latency 4.05s
+[ort_int8_pc:beam] 160/200 mean latency 4.07s
+[ort_int8_pc:beam] 170/200 mean latency 4.04s
+[ort_int8_pc:beam] 180/200 mean latency 4.02s
+[ort_int8_pc:beam] 190/200 mean latency 4.08s
+[ort_int8_pc:beam] 200/200 mean latency 4.02s
+/home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase4_optimization/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:615: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+[ort_int8_pc:mbr] 10/40 mean latency 12.52s
+[ort_int8_pc:mbr] 20/40 mean latency 11.84s
+[ort_int8_pc:mbr] 30/40 mean latency 12.52s
+[ort_int8_pc:mbr] 40/40 mean latency 12.80s
+[ort_int8_pc:long-beam] 6.48s (1234 tokens, truncated=True)
+[ort_int8_pc:long-mbr] 18.45s (1234 tokens, truncated=True)
+[ort_int8_pc] DONE | peak RSS 2855 MB | disk 700 MB
