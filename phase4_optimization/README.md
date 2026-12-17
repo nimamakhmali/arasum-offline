@@ -39,10 +39,22 @@ Baseline: همان مدل FP32 با PyTorch روی CPU همین لپ‌تاپ (I
 - baseline روی این لپ‌تاپ هم زیر ۱۵ ثانیه است. هدف «۶۰ به ۱۵ ثانیه» در این اندازه‌گیری تکرار نشد.
 - ONNX Runtime در این نصب با ۲ نخ از PyTorch کندتر است و حافظهٔ بیشتری می‌گیرد.
 - GGUF: مبدل رسمی llama.cpp (commit `08c00f2b`) معماری MBart را پشتیبانی نمی‌کند (`logs/gguf_probe.log`).
-- ROUGE مطلق (R1 ≈ 0.32، R2 ≈ 0.16، RL ≈ 0.28) زیر اهداف پروژه است و این مربوط به خود مدل است، نه کوانتیزاسیون. BERTScore در این فاز اندازه‌گیری نشده است.
+- ROUGE مطلق (R1 ≈ 0.32، R2 ≈ 0.16، RL ≈ 0.28) زیر اهداف پروژه است و این مربوط به خود مدل است، نه کوانتیزاسیون. BERTScore (xlm-roberta-large) برای FP32 و CT2 INT8 اندازه‌گیری شد: raw F1 حدود 0.906 برای هر دو، بدون تفاوت قابل‌تشخیص در beam (جزئیات: بخش ۴-ب گزارش).
 
 ## بازتولید
     bash setup_env.sh                 # ساخت .venv
     source .venv/bin/activate
     bash run_all.sh                   # حدود ۳ ساعت؛ برق وصل و governor روی performance
 تذکر: `run_all.sh` و حالت `quick` آن فقط از نظر سینتکس (`bash -n`) بررسی شده‌اند و اجرای کامل آن‌ها پس از بازنویسی انجام نشده است. مراحل اصلی هر کدام جداگانه در این فاز اجرا و تأیید شده‌اند.
+
+## BERTScore (اختیاری، نیاز به اینترنت)
+
+`scripts/s10_bertscore.py` خلاصه‌های ذخیره‌شدهٔ `results/result_torch_fp32.json` و `results/result_ct2_int8.json` را با `xlm-roberta-large` (روش سلول 12I فاز ۳، baseline نامرتبط) امتیاز می‌دهد و چیزی دوباره تولید نمی‌کند. چون حدود ۲.۲ گیگابایت مدل دانلود می‌کند، عمداً در `run_all.sh` نیست.
+
+~~~bash
+pip freeze | grep -iE '^(torch|transformers|numpy|tokenizers)==' > /tmp/constraints.txt
+pip install bert_score -c /tmp/constraints.txt
+python scripts/s10_bertscore.py
+~~~
+
+خروجی: `results/bertscore.json` و `reports/bertscore_phase4.md`. اجرای اول روی این لپ‌تاپ حدود ۲۴ دقیقه طول کشید (بیشتر دانلود و بارگذاری مدل). این زمان اندازه‌گیری تأخیر نیست.
