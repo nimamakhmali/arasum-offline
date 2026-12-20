@@ -1,0 +1,10 @@
+cpu_count=12  texts (target -> counted words): {1000: 1000}
+threads batch  words  ratio  chunks  achiev median_s    min_s    max_s   s/1000w 
+      4    16   1000    0.3      19   0.305     5.03     4.94     5.26      5.03 
+      3    16   1000    0.3      19   0.305     6.35     6.29     6.69      6.35 
+      1    16   1000    0.3      19   0.305     7.72     7.42     7.81      7.72 
+      2    16   1000    0.3      19   0.305     7.27     5.53     7.88      7.27 
+      2    16   1000    0.3      19   0.305     4.46     3.97     6.82      4.46 
+
+peak RSS of this process (all configs above): 823 MB
+saved: /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase5_api/reports/bench_threads2.json

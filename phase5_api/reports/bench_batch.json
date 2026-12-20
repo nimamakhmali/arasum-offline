@@ -1,0 +1,67 @@
+{
+ "args": {
+  "threads": "2",
+  "batch_sizes": "4,8,16,32",
+  "sizes": "1000",
+  "ratios": "0.3",
+  "reps": 3,
+  "seed": 0,
+  "tag": "batch"
+ },
+ "cpu_count": 12,
+ "peak_rss_mb": 673.92578125,
+ "rows": [
+  {
+   "threads": 2,
+   "batch_size": 4,
+   "words": 1000,
+   "ratio": 0.3,
+   "chunks": 19,
+   "achieved": 0.307,
+   "times": [
+    9.977,
+    9.981,
+    9.84
+   ]
+  },
+  {
+   "threads": 2,
+   "batch_size": 8,
+   "words": 1000,
+   "ratio": 0.3,
+   "chunks": 19,
+   "achieved": 0.307,
+   "times": [
+    4.006,
+    4.184,
+    4.633
+   ]
+  },
+  {
+   "threads": 2,
+   "batch_size": 16,
+   "words": 1000,
+   "ratio": 0.3,
+   "chunks": 19,
+   "achieved": 0.305,
+   "times": [
+    3.725,
+    4.762,
+    4.724
+   ]
+  },
+  {
+   "threads": 2,
+   "batch_size": 32,
+   "words": 1000,
+   "ratio": 0.3,
+   "chunks": 19,
+   "achieved": 0.303,
+   "times": [
+    8.865,
+    8.488,
+    4.419
+   ]
+  }
+ ]
+}
