@@ -1,0 +1,338 @@
+{
+ "args": {
+  "configs": "2:16,3:16,4:16,6:16,2:8,4:8",
+  "size": 1000,
+  "ratio": 0.3,
+  "rounds": 6,
+  "cpus": null,
+  "seed": 0,
+  "tag": "interleaved"
+ },
+ "words": 1000,
+ "rows": [
+  {
+   "round": 0,
+   "threads": 2,
+   "batch": 16,
+   "sec": 7.658,
+   "chunks": 19,
+   "mhz": 2100.056,
+   "temp": 71.0
+  },
+  {
+   "round": 0,
+   "threads": 3,
+   "batch": 16,
+   "sec": 7.401,
+   "chunks": 19,
+   "mhz": 1600.805,
+   "temp": 71.0
+  },
+  {
+   "round": 0,
+   "threads": 4,
+   "batch": 16,
+   "sec": 5.488,
+   "chunks": 19,
+   "mhz": 1902.528,
+   "temp": 71.0
+  },
+  {
+   "round": 0,
+   "threads": 6,
+   "batch": 16,
+   "sec": 4.757,
+   "chunks": 19,
+   "mhz": 1299.934,
+   "temp": 70.05
+  },
+  {
+   "round": 0,
+   "threads": 2,
+   "batch": 8,
+   "sec": 8.714,
+   "chunks": 19,
+   "mhz": 1900.0,
+   "temp": 72.05
+  },
+  {
+   "round": 0,
+   "threads": 4,
+   "batch": 8,
+   "sec": 6.567,
+   "chunks": 19,
+   "mhz": 1353.551,
+   "temp": 70.05
+  },
+  {
+   "round": 1,
+   "threads": 3,
+   "batch": 16,
+   "sec": 7.45,
+   "chunks": 19,
+   "mhz": 1700.058,
+   "temp": 70.05
+  },
+  {
+   "round": 1,
+   "threads": 4,
+   "batch": 16,
+   "sec": 6.381,
+   "chunks": 19,
+   "mhz": 1300.118,
+   "temp": 70.05
+  },
+  {
+   "round": 1,
+   "threads": 6,
+   "batch": 16,
+   "sec": 5.972,
+   "chunks": 19,
+   "mhz": 1301.046,
+   "temp": 71.0
+  },
+  {
+   "round": 1,
+   "threads": 2,
+   "batch": 8,
+   "sec": 9.308,
+   "chunks": 19,
+   "mhz": 1500.049,
+   "temp": 71.0
+  },
+  {
+   "round": 1,
+   "threads": 4,
+   "batch": 8,
+   "sec": 6.568,
+   "chunks": 19,
+   "mhz": 1527.173,
+   "temp": 70.05
+  },
+  {
+   "round": 1,
+   "threads": 2,
+   "batch": 16,
+   "sec": 8.862,
+   "chunks": 19,
+   "mhz": 1359.009,
+   "temp": 71.0
+  },
+  {
+   "round": 2,
+   "threads": 4,
+   "batch": 16,
+   "sec": 6.431,
+   "chunks": 19,
+   "mhz": 1632.076,
+   "temp": 71.0
+  },
+  {
+   "round": 2,
+   "threads": 6,
+   "batch": 16,
+   "sec": 5.211,
+   "chunks": 19,
+   "mhz": 1500.852,
+   "temp": 71.0
+  },
+  {
+   "round": 2,
+   "threads": 2,
+   "batch": 8,
+   "sec": 9.499,
+   "chunks": 19,
+   "mhz": 1500.098,
+   "temp": 72.0
+  },
+  {
+   "round": 2,
+   "threads": 4,
+   "batch": 8,
+   "sec": 5.984,
+   "chunks": 19,
+   "mhz": 1500.115,
+   "temp": 71.0
+  },
+  {
+   "round": 2,
+   "threads": 2,
+   "batch": 16,
+   "sec": 8.97,
+   "chunks": 19,
+   "mhz": 1500.032,
+   "temp": 72.0
+  },
+  {
+   "round": 2,
+   "threads": 3,
+   "batch": 16,
+   "sec": 7.402,
+   "chunks": 19,
+   "mhz": 1400.056,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 6,
+   "batch": 16,
+   "sec": 5.333,
+   "chunks": 19,
+   "mhz": 1400.235,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 2,
+   "batch": 8,
+   "sec": 8.255,
+   "chunks": 19,
+   "mhz": 1461.192,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 4,
+   "batch": 8,
+   "sec": 6.422,
+   "chunks": 19,
+   "mhz": 1400.464,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 2,
+   "batch": 16,
+   "sec": 9.016,
+   "chunks": 19,
+   "mhz": 1601.348,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 3,
+   "batch": 16,
+   "sec": 8.249,
+   "chunks": 19,
+   "mhz": 1703.015,
+   "temp": 72.0
+  },
+  {
+   "round": 3,
+   "threads": 4,
+   "batch": 16,
+   "sec": 6.145,
+   "chunks": 19,
+   "mhz": 1600.329,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 2,
+   "batch": 8,
+   "sec": 7.542,
+   "chunks": 19,
+   "mhz": 1700.023,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 4,
+   "batch": 8,
+   "sec": 6.48,
+   "chunks": 19,
+   "mhz": 1425.173,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 2,
+   "batch": 16,
+   "sec": 8.693,
+   "chunks": 19,
+   "mhz": 1604.118,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 3,
+   "batch": 16,
+   "sec": 7.464,
+   "chunks": 19,
+   "mhz": 1431.996,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 4,
+   "batch": 16,
+   "sec": 6.719,
+   "chunks": 19,
+   "mhz": 1600.596,
+   "temp": 72.0
+  },
+  {
+   "round": 4,
+   "threads": 6,
+   "batch": 16,
+   "sec": 5.396,
+   "chunks": 19,
+   "mhz": 1700.177,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 4,
+   "batch": 8,
+   "sec": 6.738,
+   "chunks": 19,
+   "mhz": 1200.261,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 2,
+   "batch": 16,
+   "sec": 10.191,
+   "chunks": 19,
+   "mhz": 1500.015,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 3,
+   "batch": 16,
+   "sec": 7.712,
+   "chunks": 19,
+   "mhz": 1501.218,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 4,
+   "batch": 16,
+   "sec": 7.735,
+   "chunks": 19,
+   "mhz": 1432.689,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 6,
+   "batch": 16,
+   "sec": 7.065,
+   "chunks": 19,
+   "mhz": 1200.051,
+   "temp": 72.0
+  },
+  {
+   "round": 5,
+   "threads": 2,
+   "batch": 8,
+   "sec": 9.048,
+   "chunks": 19,
+   "mhz": 1700.0,
+   "temp": 72.0
+  }
+ ]
+}

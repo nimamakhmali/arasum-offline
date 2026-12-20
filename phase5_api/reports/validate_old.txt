@@ -1,0 +1,6 @@
+mode=old  held-out articles: 20  words min/median/max: 310/443/743
+ ratio     mean   median      std      min-max mean|err|   in+-20%   dropped      sec
+  0.10    0.099    0.099    0.020 0.063-0.141      0.159       75%    0.000     1.09
+  0.20    0.202    0.199    0.021 0.161-0.256      0.082       95%    0.000     1.67
+  0.30    0.278    0.283    0.032 0.206-0.333      0.101       80%    0.000     2.08
+saved: /home/nimamakhmali/Documents/Arabi/arabic-offline-summarizer/phase5_api/reports/validate_old.json

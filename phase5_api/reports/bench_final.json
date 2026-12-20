@@ -1,0 +1,171 @@
+{
+ "args": {
+  "threads": "8",
+  "batch_sizes": "",
+  "sizes": "300,1000,2000,3000",
+  "ratios": "0.1,0.2,0.3",
+  "reps": 3,
+  "seed": 0,
+  "tag": "final"
+ },
+ "cpu_count": 12,
+ "peak_rss_mb": 791.953125,
+ "rows": [
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 300,
+   "ratio": 0.1,
+   "chunks": 2,
+   "achieved": 0.1133,
+   "times": [
+    0.849,
+    0.825,
+    0.81
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 300,
+   "ratio": 0.2,
+   "chunks": 3,
+   "achieved": 0.18,
+   "times": [
+    1.13,
+    1.139,
+    1.216
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 300,
+   "ratio": 0.3,
+   "chunks": 6,
+   "achieved": 0.38,
+   "times": [
+    1.696,
+    1.713,
+    1.616
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 1000,
+   "ratio": 0.1,
+   "chunks": 5,
+   "achieved": 0.089,
+   "times": [
+    1.823,
+    1.893,
+    1.804
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 1000,
+   "ratio": 0.2,
+   "chunks": 11,
+   "achieved": 0.221,
+   "times": [
+    3.128,
+    3.41,
+    3.297
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 1000,
+   "ratio": 0.3,
+   "chunks": 19,
+   "achieved": 0.305,
+   "times": [
+    4.148,
+    4.17,
+    4.386
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 2000,
+   "ratio": 0.1,
+   "chunks": 11,
+   "achieved": 0.0985,
+   "times": [
+    4.245,
+    4.137,
+    4.824
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 2000,
+   "ratio": 0.2,
+   "chunks": 22,
+   "achieved": 0.1915,
+   "times": [
+    7.459,
+    7.721,
+    7.226
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 2000,
+   "ratio": 0.3,
+   "chunks": 37,
+   "achieved": 0.2755,
+   "times": [
+    8.851,
+    8.369,
+    8.64
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 3000,
+   "ratio": 0.1,
+   "chunks": 16,
+   "achieved": 0.0953,
+   "times": [
+    7.616,
+    7.027,
+    7.98
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 3000,
+   "ratio": 0.2,
+   "chunks": 32,
+   "achieved": 0.188,
+   "times": [
+    10.355,
+    10.38,
+    11.431
+   ]
+  },
+  {
+   "threads": 8,
+   "batch_size": 16,
+   "words": 3000,
+   "ratio": 0.3,
+   "chunks": 56,
+   "achieved": 0.2827,
+   "times": [
+    15.632,
+    14.808,
+    14.577
+   ]
+  }
+ ]
+}

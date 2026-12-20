@@ -54,3 +54,12 @@ phase4_optimization/results_quick/
 phase4_optimization/reports_quick/
 phase4_optimization/**/*.bak*
 phase4_optimization/package/
+
+# phase5
+phase5_api/.venv/
+phase5_api/model/
+phase5_api/dist/
+phase5_api/build/
+phase5_api/src/*.egg-info/
+phase5_api/.pytest_cache/
+phase5_api/**/__pycache__/

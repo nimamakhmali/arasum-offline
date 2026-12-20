@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arasum"
+version = "1.0.0"
+description = "Offline Arabic text summarization (fine-tuned AraBART, CTranslate2 INT8): Python library and local REST API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "BitForge Team" }]
+keywords = ["arabic", "summarization", "offline", "ctranslate2", "fastapi"]
+dependencies = [
+    "ctranslate2>=4.3,<5",
+    "transformers>=4.40,<5",
+    "tokenizers>=0.19",
+    "numpy>=1.26,<2",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2.6"]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+arasum = "arasum.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: needs the real model and the Phase 4 data"]

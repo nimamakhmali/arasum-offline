@@ -1,0 +1,34 @@
+server up in 1.1s at http://127.0.0.1:8765
+PASS  GET /health  {"status":"ok","model_loaded":true,"version":"1.0.0"}
+PASS  GET /v1/info  {"name":"arasum","version":"1.0.0","model_loaded":true,"model":{"name":"arabart-xlsum-ct2-int8","backend":"ctranslate2 4.9.2","compute_type":"int8","threads":8,"num_beams":8,"mbr_samples":16,"max_source_tokens":1024},"limits":{"min_words":300,"max_words":3000,"min_ratio":0.1,"max_ratio":0.3},"defaul
+PASS  GET /docs (Swagger UI)  status=200
+PASS  GET /openapi.json has /v1/summarize  
+PASS  POST summarize ok  status=200 keys=['achieved_ratio', 'chunks', 'elapsed_seconds', 'input_words', 'mbr', 'model', 'requested_ratio', 'sections', 'summary', 'summary_words']
+     input_words=917 summary_words=201 achieved=0.2192 chunks=10 elapsed=2.424 wall=2.46s
+PASS  details=true returns sections  
+PASS  deterministic (same request -> same summary)  
+PASS  format=bullets  status=200
+PASS  mbr=true  status=200 wall=15.23s
+PASS  empty text  status=422 code=EMPTY_TEXT
+PASS  whitespace text  status=422 code=EMPTY_TEXT
+PASS  too short (100 words)  status=422 code=TEXT_TOO_SHORT
+PASS  too long (3100 words)  status=422 code=TEXT_TOO_LONG
+PASS  ratio 0.5  status=422 code=INVALID_RATIO
+PASS  ratio 0.05  status=422 code=INVALID_RATIO
+PASS  format xml  status=422 code=INVALID_REQUEST
+PASS  missing text field  status=422 code=INVALID_REQUEST
+PASS  english text  status=422 code=NOT_ARABIC
+PASS  malformed JSON  status=422 code=INVALID_REQUEST
+PASS  payload > 5 MB  status=413 code=PAYLOAD_TOO_LARGE
+PASS  GET on POST-only route -> 405  status=405
+PASS  unknown path -> 404  status=404
+     serial latencies: ['2.46', '1.67', '1.09']
+PASS  6 concurrent requests all 200  statuses=[200] wall=8.84s latencies min/median/max=1.18/5.86/8.83
+PASS  health after load  
+PASS  no Traceback in server log  count=0 (log: reports/live_server_main.log)
+PASS  auth: no key  status=401 code=UNAUTHORIZED
+PASS  auth: wrong key  status=401 code=UNAUTHORIZED
+PASS  auth: correct key  status=200
+     (info) without key: /health=200 /docs=200 /v1/info=401
+
+28 checks, 28 passed, 0 failed
