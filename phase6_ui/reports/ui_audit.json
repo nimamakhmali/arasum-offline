@@ -1,0 +1,84 @@
+{
+ "ratio_view_initial": "20\n%",
+ "indic_chars_initial": [],
+ "ctl_children (id, class, top, height, gap_from_prev)": [
+  [
+   "",
+   "block  svelte-1plpy97 padded hide-co",
+   25,
+   49,
+   0
+  ],
+  [
+   "ratio-view",
+   "block  svelte-1plpy97 padded hide-co",
+   90,
+   89,
+   16
+  ],
+  [
+   "",
+   "form svelte-d5xbca",
+   196,
+   23,
+   16
+  ],
+  [
+   "presets",
+   "row  svelte-7xavid unequal-height",
+   235,
+   40,
+   16
+  ],
+  [
+   "",
+   "form svelte-d5xbca",
+   291,
+   132,
+   16
+  ],
+  [
+   "run-btn",
+   "lg primary  svelte-xzq5jh",
+   438,
+   56,
+   16
+  ],
+  [
+   "clear-btn",
+   "lg secondary  svelte-xzq5jh",
+   510,
+   44,
+   16
+  ]
+ ],
+ "overflow_ctl_1440": [],
+ "overflow_input_1440": [],
+ "ratio_after_ArrowRight (expect 21%)": "21\n%",
+ "ratio_after_preset_detailed (expect 30%)": "30\n%",
+ "ratio_after_preset_balanced (expect 20%)": "20\n%",
+ "indic_chars_after_result": [],
+ "stat_chips": [
+  "کلمات متن | 700",
+  "کلمات خلاصه | 127",
+  "نسبت واقعی | 18.1% | درخواستی: 20%",
+  "تعداد بخش‌ها | 8",
+  "زمان | 1.78 s",
+  "روش | Beam"
+ ],
+ "fonts": [
+  "ArasumLatin 400 loaded",
+  "ArasumLatin 500 loaded",
+  "ArasumLatin 600 loaded",
+  "ArasumLatin 700 loaded",
+  "ArasumNaskh 400 loaded",
+  "ArasumNaskh 500 unloaded",
+  "ArasumNaskh 700 unloaded",
+  "ArasumSans 400 loaded",
+  "ArasumSans 500 loaded",
+  "ArasumSans 600 loaded",
+  "ArasumSans 700 loaded"
+ ],
+ "overflow_ctl_1100": [],
+ "overflow_ctl_390": []
+}

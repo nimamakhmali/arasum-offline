@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "arasum"
-version = "1.0.0"
+version = "1.0.1"
 description = "Offline Arabic text summarization (fine-tuned AraBART, CTranslate2 INT8): Python library and local REST API"
 readme = "README.md"
 requires-python = ">=3.10"

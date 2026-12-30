@@ -63,3 +63,12 @@ phase5_api/build/
 phase5_api/src/*.egg-info/
 phase5_api/.pytest_cache/
 phase5_api/**/__pycache__/
+
+# phase6
+phase6_ui/.venv/
+phase6_ui/vendor/
+phase6_ui/build/
+phase6_ui/dist-docker/
+phase6_ui/.pytest_cache/
+phase6_ui/**/__pycache__/
+phase6_ui/src/*.egg-info/

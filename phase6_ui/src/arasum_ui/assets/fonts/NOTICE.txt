@@ -1,0 +1,4 @@
+Noto Naskh Arabic, Noto Sans Arabic and Noto Sans (c) The Noto Project Authors.
+Licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Copied unmodified from the Ubuntu package fonts-noto-core (see COPYRIGHT-fonts-noto-core.txt).
+Noto Sans is used only for Latin letters, digits and the percent sign (CSS unicode-range).

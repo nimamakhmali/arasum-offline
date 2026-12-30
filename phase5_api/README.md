@@ -22,7 +22,7 @@ a separate directory (not on GitHub).
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[api,dev]" -c requirements-tested.txt     # development
 # or, from a built wheel:
-pip install "/path/to/arasum-1.0.0-py3-none-any.whl[api]" -c requirements-tested.txt
+pip install "/path/to/arasum-1.0.1-py3-none-any.whl[api]" -c requirements-tested.txt
 ~~~
 
 `requirements-tested.txt` pins the versions the tests ran with (ctranslate2 4.9.2,

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arasum-ui"
+version = "1.0.0"
+description = "Offline Gradio web UI for the arasum Arabic summarizer"
+requires-python = ">=3.10"
+dependencies = ["arasum[api]>=1.0.0", "gradio==6.17.3"]
+
+[project.scripts]
+arasum-ui = "arasum_ui.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+arasum_ui = ["assets/*", "assets/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -30,6 +30,30 @@ def _auth_dep(settings):
     return check
 
 
+class BodyLimitMiddleware:
+    """Reject requests whose Content-Length exceeds max_bytes with HTTP 413.
+
+    Pure ASGI on purpose: a BaseHTTPMiddleware raises "No response returned"
+    and logs a traceback when the client disconnects before a response exists.
+    """
+
+    def __init__(self, app, max_bytes):
+        self.app = app
+        self.max_bytes = max_bytes
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] == "http":
+            for name, value in scope.get("headers", ()):
+                if name == b"content-length":
+                    if value.isdigit() and int(value) > self.max_bytes:
+                        response = JSONResponse(status_code=413, content=error_payload(
+                            "PAYLOAD_TOO_LARGE", "Request body is too large.", {"max_bytes": self.max_bytes}))
+                        await response(scope, receive, send)
+                        return
+                    break
+        await self.app(scope, receive, send)
+
+
 def create_app(summarizer=None, settings=None, preload=True):
     settings = settings or (summarizer.settings if summarizer else Settings.from_env())
     summ = summarizer or Summarizer(settings)
@@ -47,13 +71,7 @@ def create_app(summarizer=None, settings=None, preload=True):
                   description=DESCRIPTION, lifespan=lifespan)
     app.state.summarizer = summ
 
-    @app.middleware("http")
-    async def limit_body(request: Request, call_next):
-        cl = request.headers.get("content-length")
-        if cl and cl.isdigit() and int(cl) > settings.max_body_bytes:
-            return JSONResponse(status_code=413, content=error_payload(
-                "PAYLOAD_TOO_LARGE", "Request body is too large.", {"max_bytes": settings.max_body_bytes}))
-        return await call_next(request)
+    app.add_middleware(BodyLimitMiddleware, max_bytes=settings.max_body_bytes)
 
     @app.exception_handler(SummarizerError)
     async def _summarizer_error(request: Request, exc: SummarizerError):

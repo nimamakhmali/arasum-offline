@@ -1,0 +1,12 @@
+services:
+  arasum:
+    build:
+      context: ./build/ctx
+      dockerfile: Dockerfile
+      target: runtime
+    image: arasum-ui:1.0.0
+    ports:
+      - "127.0.0.1:7860:7860"
+    volumes:
+      - ../phase5_api/model:/model:ro
+    restart: unless-stopped

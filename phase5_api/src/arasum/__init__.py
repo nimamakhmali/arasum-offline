@@ -1,5 +1,5 @@
 """arasum - offline Arabic summarization (AraBART fine-tuned, CTranslate2 INT8)."""
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 from .config import Settings  # noqa: E402
 from .errors import SummarizerError  # noqa: E402

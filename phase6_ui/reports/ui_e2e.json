@@ -1,0 +1,97 @@
+[
+ {
+  "name": "header rendered (HTML not sanitised)",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "theme toggle present",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "run button disabled while empty",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "model pill says ready",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "bundled fonts loaded",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "non-Arabic text flagged",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "short text flagged",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "example fills text and enables run",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "result rendered with linked sections",
+  "pass": true,
+  "extra": "summary=4 source=4"
+ },
+ {
+  "name": "stats chips shown",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "plain textbox filled",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "download button visible",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "hover highlights summary and source",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "click pins highlight",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "copy button puts summary on clipboard",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "theme toggle switches mode",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "clear resets",
+  "pass": true,
+  "extra": ""
+ },
+ {
+  "name": "NO external requests",
+  "pass": true,
+  "extra": "[]"
+ },
+ {
+  "name": "no console errors",
+  "pass": true,
+  "extra": "[]"
+ }
+]
